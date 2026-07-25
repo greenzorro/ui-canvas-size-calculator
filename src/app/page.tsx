@@ -16,7 +16,7 @@ export default function Home() {
     },
     creator: {
       '@type': 'Person',
-      name: 'Victor_42',
+      name: 'Victor42',
       url: 'https://victor42.work/',
     },
     keywords: 'UI设计,画布尺寸,UI画布大小,画布大小,屏幕分辨率,设计工具,PPI计算,DPI,界面设计',

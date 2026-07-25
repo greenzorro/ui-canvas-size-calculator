@@ -99,7 +99,7 @@ const CalculatorClientPage: React.FC = () => {
             rel="noopener noreferrer"
             className="text-primary hover:underline"
           >
-            Victor_42
+            Victor42
           </Link>
           {' | '}
           <Link 
